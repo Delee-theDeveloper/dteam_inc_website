@@ -615,6 +615,12 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
 .page-hero h1 { color: #fff; font-size: clamp(2.1rem, 4.4vw, 3.6rem); max-width: 18ch; }
 .page-hero h1 span { color: var(--highlight); }
 .page-hero-lead { max-width: 62ch; color: #d5e1ff; font-size: 1.1rem; margin: 22px 0 30px; }
+.hero-credit {
+  margin: 18px 0 0; font-size: 1.02rem; color: #cfdcff;
+  font-weight: 600; letter-spacing: .01em;
+}
+.hero-credit strong { color: var(--highlight); font-weight: 800; }
+.hero-credit span { margin: 0 10px; color: #7f96d4; }
 .breadcrumb { font-size: .85rem; color: #a9bcea; margin-bottom: 22px; }
 .breadcrumb a { color: #fff; border-bottom: 1px solid rgba(255, 255, 255, .4); }
 .breadcrumb span[aria-hidden] { margin: 0 6px; }
