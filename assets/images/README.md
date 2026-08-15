@@ -46,14 +46,19 @@ To swap any photo: drop a new file in with the **same filename**. No code change
 | `sponsor-mos-house.png` | Fundraiser sponsors (white artwork — CSS-inverted to display) |
 | `sponsor-tru-event-rental.png` | Fundraiser sponsors (very light artwork — CSS-darkened) |
 
-## Still needed
+## Still needed — DJ Fest photos
 
 | File | What to photograph | Size |
 |---|---|---|
-| `team.jpg` | Volunteers / team group shot, D.T.E.A.M. shirts or branding visible | 1000 × 750 (4:3) |
+| `dj-fest-crowd.jpg` | The room at DJ Fest — crowd, energy, people dancing | 1200 × 900 (4:3) |
+| `dj-fest-djs.jpg` | DJs performing, decks, stage | 1000 × 750 (4:3) |
+| `dj-fest-community.jpg` | Families and guests together at the event | 1000 × 750 (4:3) |
 
-Until `team.jpg` exists, the Get Involved section shows a labeled dashed placeholder — the
-page still works, it just tells you which file to drop in.
+Until these exist, those spots show a labeled dashed placeholder naming the exact file to
+drop in — the pages still work, nothing breaks.
+
+A `team.jpg` volunteer group shot is still worth having, but nothing references it right
+now: the Get Involved section uses `about-autism-awareness.jpg` instead.
 
 ## Tips
 

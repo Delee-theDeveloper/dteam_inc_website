@@ -307,6 +307,97 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
 .hero-card p { color: #ccd9f5; font-size: .97rem; }
 .hero-card .card-link { color: var(--highlight); margin-top: 12px; }
 
+/* ---------- Acronym band ---------- */
+.acronym-band { padding: 84px 0; background: #fff; text-align: center; }
+.acronym-title { font-size: clamp(1.5rem, 2.4vw, 2.1rem); margin-bottom: 34px; }
+.acronym-title span { color: var(--dteam-navy); }
+.acronym-list {
+  list-style: none; margin: 0 0 26px; padding: 0;
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px;
+}
+.acronym-list li {
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  padding: 26px 12px; border-radius: var(--radius);
+  background: var(--accent-soft); border-bottom: 5px solid var(--accent);
+}
+.acronym-letter {
+  width: 56px; height: 56px; display: grid; place-items: center; border-radius: 14px;
+  background: var(--accent); color: #fff;
+  font-family: Montserrat, sans-serif; font-weight: 800; font-size: 1.6rem;
+}
+.acronym-list strong {
+  font-family: Montserrat, sans-serif; font-size: 1.02rem;
+  color: var(--accent-ink); letter-spacing: -.01em;
+}
+.acronym-note { color: var(--muted); margin: 0; font-size: 1.02rem; }
+
+/* ---------- DJ Fest band ---------- */
+.djfest-band { background: var(--dteam-light); }
+.djfest-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 64px; align-items: center; }
+.djfest-copy > p { color: var(--body); max-width: 56ch; margin: 20px 0 24px; }
+.djfest-list {
+  list-style: none; margin: 0 0 30px; padding: 0;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+}
+.djfest-list li {
+  padding: 12px 16px; border-radius: var(--radius-sm); background: #fff;
+  border-left: 5px solid var(--accent); font-size: .93rem; font-weight: 600;
+}
+
+/* ---------- Event page ---------- */
+.event-facts {
+  margin-top: 44px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+}
+.fact-chip {
+  padding: 22px 24px; border-radius: var(--radius);
+  background: #fff; border: 1px solid var(--border); border-top: 5px solid var(--accent);
+}
+.fact-label {
+  display: block; font-size: .74rem; font-weight: 800; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 8px;
+}
+.fact-value { font-family: Montserrat, sans-serif; font-size: 1.1rem; color: var(--accent-ink); }
+
+.fund-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.fund-card {
+  padding: 30px; background: #fff; border: 1px solid var(--border);
+  border-top: 5px solid var(--accent); border-radius: var(--radius-lg);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.fund-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.fund-card h3 { font-size: 1.16rem; margin-bottom: 10px; }
+.fund-card p { color: var(--body); font-size: .96rem; margin: 0; }
+.fund-note {
+  margin-top: 26px; padding: 24px 28px; border-radius: var(--radius);
+  background: var(--accent-soft); border-left: 6px solid var(--accent);
+}
+.fund-note p { margin: 0; color: var(--body); }
+.fund-note strong { color: var(--accent-ink); }
+
+.photo-grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+.tier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.tier-card {
+  display: flex; flex-direction: column; padding: 32px;
+  background: #fff; border: 1px solid var(--border);
+  border-top: 6px solid var(--accent); border-radius: var(--radius-lg);
+}
+.tier-name {
+  font-size: .78rem; font-weight: 800; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--accent-ink);
+}
+.tier-amount {
+  font-family: Montserrat, sans-serif; font-size: 1.9rem; font-weight: 800;
+  color: var(--ink); margin: 10px 0 20px;
+}
+.tier-card ul { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 12px; flex: 1; }
+.tier-card li { position: relative; padding-left: 28px; color: var(--body); font-size: .95rem; }
+.tier-card li::before {
+  content: "✓"; position: absolute; left: 0; top: 0;
+  color: var(--accent-ink); font-weight: 800;
+}
+.tier-footnote { margin: 28px 0 0; text-align: center; color: var(--muted); }
+
 /* ---------- Mission strip ---------- */
 .mission-strip { background: var(--dteam-dark); color: #fff; }
 .strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
@@ -666,7 +757,12 @@ footer { background: #070d24; color: #fff; padding: 68px 0 26px; border-top: 5px
   .hero { min-height: auto; }
   .hero-grid { grid-template-columns: 1fr; gap: 44px; padding: 76px 0; }
   .split, .impact-grid, .contact-grid, .donate-card, .partners-grid,
-  .program-card-feature, .team-band { grid-template-columns: 1fr; gap: 36px; }
+  .program-card-feature, .team-band, .djfest-grid { grid-template-columns: 1fr; gap: 36px; }
+  .event-facts, .fund-grid, .tier-grid, .photo-grid-3 { grid-template-columns: 1fr 1fr; }
+  .acronym-list { grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .acronym-list li { padding: 18px 6px; }
+  .acronym-letter { width: 44px; height: 44px; font-size: 1.25rem; }
+  .acronym-list strong { font-size: .82rem; }
   .section, .impact-section { padding: 78px 0; }
   .donate-section { padding: 68px 0 78px; }
   .section-heading { display: block; }
@@ -697,7 +793,12 @@ footer { background: #070d24; color: #fff; padding: 68px 0 26px; border-top: 5px
   .strip-grid { grid-template-columns: 1fr 1fr; }
   .strip-grid div:nth-child(2) { border-right: 0; }
   .strip-grid div { border-bottom: 1px solid rgba(255, 255, 255, .1); }
-  .program-grid, .metrics, .photo-grid { grid-template-columns: 1fr; }
+  .program-grid, .metrics, .photo-grid, .photo-grid-3,
+  .event-facts, .fund-grid, .tier-grid, .djfest-list { grid-template-columns: 1fr; }
+  .acronym-band { padding: 60px 0; }
+  .acronym-list { grid-template-columns: 1fr; gap: 10px; }
+  .acronym-list li { flex-direction: row; justify-content: flex-start; gap: 16px; padding: 14px 18px; text-align: left; }
+  .acronym-letter { width: 40px; height: 40px; font-size: 1.15rem; flex: none; }
   .program-card, .program-card-feature, .involve-card, .contact-form { padding: 26px; }
   .narrow { width: min(100% - 28px, 880px); }
   .step-list li { padding: 24px 22px 24px 22px; }
