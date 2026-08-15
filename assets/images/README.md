@@ -46,16 +46,23 @@ To swap any photo: drop a new file in with the **same filename**. No code change
 | `sponsor-mos-house.png` | Fundraiser sponsors (white artwork — CSS-inverted to display) |
 | `sponsor-tru-event-rental.png` | Fundraiser sponsors (very light artwork — CSS-darkened) |
 
-## Still needed — DJ Fest photos
+## DJ Fest photos
 
-| File | What to photograph | Size |
+| File | Source | Used in |
 |---|---|---|
-| `dj-fest-crowd.jpg` | The room at DJ Fest — crowd, energy, people dancing | 1200 × 900 (4:3) |
-| `dj-fest-djs.jpg` | DJs performing, decks, stage | 1000 × 750 (4:3) |
-| `dj-fest-community.jpg` | Families and guests together at the event | 1000 × 750 (4:3) |
+| `DJFEST_DTEAM.png` | Supplied by D.T.E.A.M. (original) | master copy — not referenced |
+| `DJ Fest.png` | Supplied by D.T.E.A.M. (original) | master copy — not referenced |
+| `dj-fest-promo.jpg` | Optimized from `DJFEST_DTEAM.png` | Events — "A party with a purpose" |
+| `dj-fest-community.jpg` | Optimized from `DJ Fest.png` | Events gallery "The night" + home DJ Fest band |
 
-Until these exist, those spots show a labeled dashed placeholder naming the exact file to
-drop in — the pages still work, nothing breaks.
+The two originals are large PNGs (2.1 MB and 504 KB). The site uses the optimized `.jpg`
+versions instead. Safe to delete the originals once you're happy with how they look.
+
+## Sponsor logos
+
+Five sponsor logos live in `assets/images/Sponsors/`. `sponsor-tru-event-rental.png` is
+still in the parent folder — move it into `Sponsors/` if you want them all together, and
+update the two `src` paths in `index.html` and `events.html`.
 
 A `team.jpg` volunteer group shot is still worth having, but nothing references it right
 now: the Get Involved section uses `about-autism-awareness.jpg` instead.

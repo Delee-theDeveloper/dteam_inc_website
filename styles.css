@@ -374,7 +374,7 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
 .fund-note p { margin: 0; color: var(--body); }
 .fund-note strong { color: var(--accent-ink); }
 
-.photo-grid-3 { grid-template-columns: repeat(3, 1fr); }
+/* moved below .photo-grid so it wins — see the photo grid section */
 
 .tier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .tier-card {
@@ -464,6 +464,7 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
 
 /* ---------- Photo grid ---------- */
 .photo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.photo-grid.photo-grid-3 { grid-template-columns: repeat(3, 1fr); }
 .photo-grid .media { border-top: 5px solid var(--accent); border-radius: var(--radius); }
 
 /* ---------- Impact ---------- */
@@ -577,6 +578,28 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
 .sponsors-head p { color: #c6d3f2; margin: 16px 0 0; }
 .logo-row-dark.logo-row-named { grid-template-columns: repeat(3, 1fr); }
 .logo-row-dark .logo-chip { background: #fff; border-color: rgba(255, 255, 255, .2); }
+
+/* Power sponsor — one business raised above the wall */
+.power-sponsor {
+  display: grid; grid-template-columns: auto 1fr; gap: 32px; align-items: center;
+  position: relative; margin: 0 0 34px; padding: 34px 38px;
+  background: rgba(255, 255, 255, .07); border: 1px solid rgba(158, 222, 35, .45);
+  border-left: 6px solid var(--highlight); border-radius: var(--radius-lg);
+}
+.power-badge {
+  position: absolute; top: -13px; left: 34px;
+  background: var(--highlight); color: var(--highlight-ink);
+  padding: 5px 16px; border-radius: 999px;
+  font-size: .72rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+}
+.power-logo {
+  display: grid; place-items: center; width: 150px; height: 110px;
+  background: #fff; border-radius: var(--radius); padding: 16px;
+}
+.power-logo-img { max-height: 78px; max-width: 100%; width: auto; object-fit: contain; filter: invert(1); }
+.power-copy h3 { color: #fff; margin-bottom: 10px; }
+.power-copy p { color: #d3e0fb; margin: 0; max-width: 62ch; }
+.power-copy strong { color: var(--highlight); }
 
 /* ---------- Interior page (Parent Corner) ---------- */
 .page-hero {
@@ -758,7 +781,9 @@ footer { background: #070d24; color: #fff; padding: 68px 0 26px; border-top: 5px
   .hero-grid { grid-template-columns: 1fr; gap: 44px; padding: 76px 0; }
   .split, .impact-grid, .contact-grid, .donate-card, .partners-grid,
   .program-card-feature, .team-band, .djfest-grid { grid-template-columns: 1fr; gap: 36px; }
-  .event-facts, .fund-grid, .tier-grid, .photo-grid-3 { grid-template-columns: 1fr 1fr; }
+  .event-facts, .fund-grid, .tier-grid, .photo-grid.photo-grid-3 { grid-template-columns: 1fr 1fr; }
+  .power-sponsor { grid-template-columns: 1fr; gap: 22px; padding: 32px 26px; text-align: center; justify-items: center; }
+  .power-badge { left: 50%; transform: translateX(-50%); }
   .acronym-list { grid-template-columns: repeat(5, 1fr); gap: 8px; }
   .acronym-list li { padding: 18px 6px; }
   .acronym-letter { width: 44px; height: 44px; font-size: 1.25rem; }
@@ -793,7 +818,7 @@ footer { background: #070d24; color: #fff; padding: 68px 0 26px; border-top: 5px
   .strip-grid { grid-template-columns: 1fr 1fr; }
   .strip-grid div:nth-child(2) { border-right: 0; }
   .strip-grid div { border-bottom: 1px solid rgba(255, 255, 255, .1); }
-  .program-grid, .metrics, .photo-grid, .photo-grid-3,
+  .program-grid, .metrics, .photo-grid, .photo-grid.photo-grid-3,
   .event-facts, .fund-grid, .tier-grid, .djfest-list { grid-template-columns: 1fr; }
   .acronym-band { padding: 60px 0; }
   .acronym-list { grid-template-columns: 1fr; gap: 10px; }
