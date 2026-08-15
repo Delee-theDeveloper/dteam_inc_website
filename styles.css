@@ -582,7 +582,7 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
 .donate-actions small a { color: #fff; border-bottom: 1px solid rgba(255, 255, 255, .5); }
 
 /* ---------- Donate ---------- */
-.donate-section { padding: 0 0 104px; background: #fff; }
+.donate-section { padding: 96px 0 104px; background: #fff; }
 .donate-card {
   padding: 56px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 60px;
   align-items: center; border-radius: var(--radius-lg); color: #fff;
@@ -668,6 +668,7 @@ footer { background: #070d24; color: #fff; padding: 68px 0 26px; border-top: 5px
   .split, .impact-grid, .contact-grid, .donate-card, .partners-grid,
   .program-card-feature, .team-band { grid-template-columns: 1fr; gap: 36px; }
   .section, .impact-section { padding: 78px 0; }
+  .donate-section { padding: 68px 0 78px; }
   .section-heading { display: block; }
   .section-heading > p { margin-top: 20px; }
   .involve-grid { grid-template-columns: 1fr; }
