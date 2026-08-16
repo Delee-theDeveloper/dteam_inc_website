@@ -58,6 +58,14 @@ To swap any photo: drop a new file in with the **same filename**. No code change
 The two originals are large PNGs (2.1 MB and 504 KB). The site uses the optimized `.jpg`
 versions instead. Safe to delete the originals once you're happy with how they look.
 
+## Still needed
+
+| File | What to photograph | Size |
+|---|---|---|
+| `parent-corner-consultation.jpg` | An autism family in a one-on-one consultation with D.T.E.A.M. — parent(s) and a team member at a table, papers or a tablet between them, faces visible | 1200 × 900 (4:3) |
+
+Shows a labeled placeholder in the Parent Corner hero until you add it.
+
 ## Sponsor logos
 
 Five sponsor logos live in `assets/images/Sponsors/`. `sponsor-tru-event-rental.png` is
