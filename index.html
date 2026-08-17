@@ -432,18 +432,37 @@
           </div>
         </div>
 
-        <form class="contact-form reveal" id="contactForm" novalidate>
+        <!--
+          Submissions are emailed to delisa@nerdzworld.com via FormSubmit.
+          ACTIVATION (one time, required): submit this form once after the site is live.
+          FormSubmit emails delisa@nerdzworld.com a confirmation link — click it and the
+          form starts working. Nothing arrives until that link is clicked.
+          Then, to stop bots harvesting the address from this page, log in at formsubmit.co,
+          copy the hashed endpoint, and replace the address in the action= URL with it.
+        -->
+        <form class="contact-form reveal" id="contactForm"
+              action="https://formsubmit.co/delisa@nerdzworld.com" method="POST">
+          <input type="hidden" name="_subject" value="DTEAM website — new contact message" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="https://www.dteaminc.org/thank-you.html" />
+          <!-- Honeypot: bots fill it, people never see it -->
+          <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
           <label for="cf-name">
             Name
-            <input id="cf-name" type="text" name="name" placeholder="Your name" autocomplete="name" required />
+            <input id="cf-name" type="text" name="Name" placeholder="Your name" autocomplete="name" required />
           </label>
           <label for="cf-email">
             Email
             <input id="cf-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
           </label>
+          <label for="cf-phone">
+            Phone <span class="label-optional">(optional)</span>
+            <input id="cf-phone" type="tel" name="Phone" placeholder="(812) 555-0100" autocomplete="tel" />
+          </label>
           <label for="cf-interest">
             I’m interested in
-            <select id="cf-interest" name="interest">
+            <select id="cf-interest" name="Interested in">
               <option>General Information</option>
               <option>Autism Family &amp; Parent Support</option>
               <option>Volunteering</option>
@@ -454,10 +473,10 @@
           </label>
           <label for="cf-message">
             Message
-            <textarea id="cf-message" name="message" rows="5" placeholder="Tell us how we can connect..." required></textarea>
+            <textarea id="cf-message" name="Message" rows="5" placeholder="Tell us how we can connect..." required></textarea>
           </label>
           <button class="btn btn-primary btn-wide" type="submit">Send Message</button>
-          <p class="form-note" id="formNote" role="status">Demo form — connect this to Formspree, Wix Forms, Replit, or your CRM.</p>
+          <p class="form-note" id="formNote" role="status">Goes straight to the D.T.E.A.M. inbox. We reply to every message.</p>
         </form>
       </div>
     </section>

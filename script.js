@@ -75,19 +75,23 @@
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
-  /* ---------- Contact form (demo handler) ---------- */
-  var form = document.getElementById('contactForm');
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var note = document.getElementById('formNote');
-      if (!form.checkValidity()) {
-        if (note) note.textContent = 'Please fill in your name, a valid email, and a message.';
-        var firstInvalid = form.querySelector(':invalid');
-        if (firstInvalid) firstInvalid.focus();
-        return;
+  /* ---------- Forms ----------
+     Forms POST to FormSubmit, which emails delisa@nerdzworld.com. We do not block
+     submission here — the browser validates, then the form posts for real. */
+  document.querySelectorAll('form[action*="formsubmit"]').forEach(function (form) {
+    form.addEventListener('submit', function () {
+      var btn = form.querySelector('button[type="submit"]');
+      if (btn && !btn.disabled) {
+        btn.dataset.label = btn.textContent;
+        btn.textContent = 'Sending…';
+        btn.disabled = true;
+        // Re-enable if the user comes back via the back button
+        setTimeout(function () {
+          btn.disabled = false;
+          btn.textContent = btn.dataset.label;
+        }, 8000);
       }
-      if (note) note.textContent = 'Thank you! This demo is ready to connect to your email or CRM.';
     });
-  }
+  });
+
 })();

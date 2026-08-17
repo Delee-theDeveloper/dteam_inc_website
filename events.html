@@ -227,7 +227,61 @@
           </article>
         </div>
 
-        <p class="tier-footnote">In-kind sponsorship counts too — venue, sound, food, printing, and supplies are just as valuable as a cheque. <a class="text-link" href="index.html#contact">Tell us what you can offer</a>.</p>
+        <p class="tier-footnote">In-kind sponsorship counts too — venue, sound, food, printing, and supplies are just as valuable as a cheque.</p>
+
+        <div class="form-grid sponsor-form-grid">
+          <div class="form-copy reveal">
+            <span class="eyebrow dark">SPONSOR ENQUIRY</span>
+            <h3 class="form-heading">Tell us what you can offer.</h3>
+            <p>Cash, product, venue, sound, printing, or a few volunteers for the door — send it
+            over and we'll come back with what it would cover.</p>
+            <ul class="value-list">
+              <li class="accent-navy"><strong>Fast reply</strong> We answer sponsor enquiries first.</li>
+              <li class="accent-green"><strong>Your call on recognition</strong> Some sponsors want the stage, some want to stay quiet. Both are fine.</li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="sponsorForm"
+                action="https://formsubmit.co/delisa@nerdzworld.com" method="POST">
+            <input type="hidden" name="_subject" value="DTEAM website — DJ Fest sponsorship enquiry" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="https://www.dteaminc.org/thank-you.html" />
+            <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <label for="sp-business">
+              Business or organization
+              <input id="sp-business" type="text" name="Business" placeholder="Your business name" autocomplete="organization" required />
+            </label>
+            <label for="sp-name">
+              Contact name
+              <input id="sp-name" type="text" name="Contact name" placeholder="Your name" autocomplete="name" required />
+            </label>
+            <label for="sp-email">
+              Email
+              <input id="sp-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+            </label>
+            <label for="sp-phone">
+              Phone <span class="label-optional">(optional)</span>
+              <input id="sp-phone" type="tel" name="Phone" placeholder="(812) 555-0100" autocomplete="tel" />
+            </label>
+            <label for="sp-tier">
+              Sponsorship level
+              <select id="sp-tier" name="Sponsorship level">
+                <option>Presenting</option>
+                <option>Supporting</option>
+                <option>Community</option>
+                <option>In-kind (venue, product, services)</option>
+                <option>Not sure yet — let's talk</option>
+              </select>
+            </label>
+            <label for="sp-message">
+              What would you like to contribute?
+              <textarea id="sp-message" name="Message" rows="4" placeholder="Cash, product, venue, services, volunteers..." required></textarea>
+            </label>
+            <button class="btn btn-primary btn-wide" type="submit">Send sponsorship enquiry</button>
+            <p class="form-note" role="status">Goes straight to the D.T.E.A.M. inbox.</p>
+          </form>
+        </div>
       </div>
     </section>
 

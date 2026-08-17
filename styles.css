@@ -747,6 +747,15 @@ input:focus, select:focus, textarea:focus {
 }
 textarea { resize: vertical; }
 .form-note { font-size: .82rem; color: var(--muted); margin: 12px 0 0; }
+.label-optional { color: var(--muted); font-weight: 600; }
+button[type="submit"]:disabled { opacity: .65; cursor: progress; transform: none; }
+
+/* Reusable copy + form two-column block */
+.form-section { background: var(--dteam-light); }
+.form-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: start; }
+.form-copy > p { color: var(--body); max-width: 52ch; margin: 18px 0 28px; }
+.form-heading { font-size: clamp(1.5rem, 2.4vw, 2rem); margin-bottom: 4px; }
+.sponsor-form-grid { margin-top: 46px; padding-top: 46px; border-top: 1px solid var(--border-strong); }
 
 /* ---------- Footer ---------- */
 footer { background: #070d24; color: #fff; padding: 68px 0 26px; border-top: 5px solid var(--highlight); }
@@ -799,7 +808,7 @@ footer { background: #070d24; color: #fff; padding: 68px 0 26px; border-top: 5px
   .hero-grid { grid-template-columns: 1fr; gap: 44px; padding: 76px 0; }
   .split, .impact-grid, .contact-grid, .donate-card, .partners-grid,
   .program-card-feature, .team-band, .djfest-grid,
-  .page-hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .page-hero-grid, .form-grid { grid-template-columns: 1fr; gap: 36px; }
   .event-facts, .fund-grid, .tier-grid, .photo-grid.photo-grid-3 { grid-template-columns: 1fr 1fr; }
   .power-sponsor { grid-template-columns: 1fr; gap: 22px; padding: 32px 26px; text-align: center; justify-items: center; }
   .power-badge { left: 50%; transform: translateX(-50%); }

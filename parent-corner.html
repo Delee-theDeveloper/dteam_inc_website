@@ -361,18 +361,58 @@
       </div>
     </section>
 
-    <section class="donate-section" id="help">
-      <div class="container donate-card">
-        <div>
-          <span class="eyebrow light">SUPPORT — CALL D.T.E.A.M.</span>
-          <h2>Stuck on any of this? That's what we're here for.</h2>
+    <section class="section form-section" id="help" aria-labelledby="help-title">
+      <div class="container form-grid">
+        <div class="form-copy reveal">
+          <span class="eyebrow dark">SUPPORT — CALL D.T.E.A.M.</span>
+          <h2 id="help-title">Stuck on any of this? <span>That's what we're here for.</span></h2>
           <p>Questions about a form, backup in a teacher or IEP meeting, or a one-on-one advice
-          call with someone who has been through it — reach out and we'll help you work it out.</p>
+          call with someone who has been through it — tell us what you need and we'll get back
+          to you.</p>
+          <div class="contact-details">
+            <div><span>Email</span><a href="mailto:hello@dteaminc.org">hello@dteaminc.org</a></div>
+            <div><span>Community</span><p>Evansville, Indiana</p></div>
+          </div>
         </div>
-        <div class="donate-actions">
-          <a class="btn btn-light btn-wide" href="index.html#contact">Request a call</a>
-          <small>Or email <a href="mailto:hello@dteaminc.org">hello@dteaminc.org</a></small>
-        </div>
+
+        <form class="contact-form reveal" id="supportForm"
+              action="https://formsubmit.co/delisa@nerdzworld.com" method="POST">
+          <input type="hidden" name="_subject" value="DTEAM website — Parent Corner support request" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="https://www.dteaminc.org/thank-you.html" />
+          <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <label for="sf-name">
+            Name
+            <input id="sf-name" type="text" name="Name" placeholder="Your name" autocomplete="name" required />
+          </label>
+          <label for="sf-email">
+            Email
+            <input id="sf-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          </label>
+          <label for="sf-phone">
+            Phone <span class="label-optional">(optional)</span>
+            <input id="sf-phone" type="tel" name="Phone" placeholder="(812) 555-0100" autocomplete="tel" />
+          </label>
+          <label for="sf-need">
+            What do you need help with?
+            <select id="sf-need" name="Need">
+              <option>A one-on-one advice call</option>
+              <option>Support in a school / IEP meeting</option>
+              <option>Help understanding a form or letter</option>
+              <option>Indiana Medicaid waivers</option>
+              <option>Finding ABA or other therapy</option>
+              <option>Technology tools for my child</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label for="sf-message">
+            Tell us a bit more
+            <textarea id="sf-message" name="Message" rows="5" placeholder="Where are you stuck? No detail is too small." required></textarea>
+          </label>
+          <button class="btn btn-primary btn-wide" type="submit">Request a call</button>
+          <p class="form-note" role="status">A real person reads every one of these. We'll get back to you.</p>
+        </form>
       </div>
     </section>
 
