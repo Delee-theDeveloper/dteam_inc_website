@@ -55,10 +55,16 @@
     if (img.complete && img.naturalWidth === 0) markMissing();
   });
 
-  /* ---------- Scroll reveal ---------- */
+  /* ---------- Scroll reveal ----------
+     Content must never be left invisible. Anything already on screen shows at once,
+     the observer handles the rest, and a load-time sweep catches any stragglers. */
   var revealables = document.querySelectorAll('.reveal');
-  if (reduceMotion || !('IntersectionObserver' in window)) {
+  function revealAll() {
     revealables.forEach(function (el) { el.classList.add('visible'); });
+  }
+
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealAll();
   } else {
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
@@ -67,8 +73,20 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    revealables.forEach(function (el) { observer.observe(el); });
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
+
+    revealables.forEach(function (el) {
+      // Already in view on first paint? Show it now, don't wait for the observer.
+      var box = el.getBoundingClientRect();
+      if (box.top < window.innerHeight && box.bottom > 0) {
+        el.classList.add('visible');
+      } else {
+        observer.observe(el);
+      }
+    });
+
+    // Safety net: whatever happens, nothing stays hidden.
+    window.addEventListener('load', function () { setTimeout(revealAll, 1200); });
   }
 
   /* ---------- Footer year ---------- */
