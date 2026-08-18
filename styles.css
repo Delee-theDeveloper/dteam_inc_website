@@ -287,9 +287,10 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
 .hero h1 span { color: var(--highlight); }
 .hero-lead { max-width: 62ch; font-size: 1.15rem; color: #dce6ff; margin: 24px 0 34px; }
 .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
-.hero-trust { margin-top: 48px; display: flex; gap: 40px; flex-wrap: wrap; }
-.hero-trust div { max-width: 250px; padding-left: 16px; border-left: 4px solid var(--dteam-green); }
-.hero-trust div:last-child { border-left-color: var(--dteam-blue); }
+.hero-trust { margin-top: 48px; display: flex; gap: 30px; flex-wrap: wrap; }
+.hero-trust div { flex: 1 1 210px; max-width: 280px; padding-left: 16px; border-left: 4px solid var(--dteam-green); }
+.hero-trust div:nth-child(2) { border-left-color: var(--dteam-blue); }
+.hero-trust div:nth-child(3) { border-left-color: var(--highlight); }
 .hero-trust strong, .hero-trust span { display: block; }
 .hero-trust strong { margin-bottom: 3px; font-family: Montserrat, sans-serif; }
 .hero-trust span { color: #c3d2f2; font-size: .9rem; line-height: 1.5; }
