@@ -344,6 +344,12 @@ select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
   padding: 12px 16px; border-radius: var(--radius-sm); background: #fff;
   border-left: 5px solid var(--accent); font-size: .93rem; font-weight: 600;
 }
+.djfest-list li.is-link { padding: 0; }
+.djfest-list li.is-link a {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 16px; border-radius: inherit; transition: background .2s, color .2s;
+}
+.djfest-list li.is-link a:hover, .djfest-list li.is-link a:focus-visible { background: var(--accent-soft); color: var(--accent-ink); }
 
 /* ---------- Event page ---------- */
 .event-facts {
